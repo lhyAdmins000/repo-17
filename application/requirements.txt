@@ -62,7 +62,7 @@ opentelemetry-instrumentation-psycopg>=0.50b0,<1
 opentelemetry-instrumentation-redis>=0.50b0,<1
 opentelemetry-instrumentation-requests>=0.50b0,<1
 opentelemetry-instrumentation-sqlalchemy>=0.50b0,<1
-opentelemetry-instrumentation-starlette>=0.50b0,<1
+opentelemetry-instrumentation-starlette>=0.63b1,<1
 orjson==3.11.7
 packaging==26.0
 pandas==3.0.2
